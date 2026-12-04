@@ -1,7 +1,7 @@
 # MosVeloWeb: критерии оценки улиц (LTS v0.2)
 
 Версия 0.2, согласована 31.10.2026. Это главный документ по методу: что влияет на оценку, какие числа стоят и откуда они взяты.
-Каждое число здесь совпадает с ключом в `config/lts_rules.yaml` (столбец «Ключ»). Если меняешь число, поменяй его в обоих местах и запиши строку в `claude/decisions.md`.
+Каждое число здесь совпадает с ключом в `config/lts_rules.yaml` (столбец «Ключ»). Если меняешь число, поменяй его в обоих местах и запиши строку в `agents/decisions.md`.
 
 Уровни: **LTS 1** — спокойно даже ребёнку; **LTS 2** — комфортно большинству взрослых (наша целевая группа); **LTS 3** — терпимо уверенным; **LTS 4** — только очень уверенным.
 
@@ -146,4 +146,4 @@
 - Crist et al. Fear Factor: Level of Traffic Stress and GPS Assessed Cycling Routes, 2019: https://spa.sdsu.edu/documents/Fear_Factor_Level_of_Traffic_Stress_and_GPS_Assess.pdf
 - Mineta Transportation Institute (K. Fang): https://transweb.sjsu.edu/node/1879
 - SWOV, Pedestrian fatality risk as a function of car impact speed: https://swov.nl/en/publicatie/pedestrian-fatality-risk-function-car-impact-speed
-- Подробное обсуждение и сравнения: https://claude.ai/artifact/Ddq5nX5S1XLdfNDpkiWJwY
+- Подробное обсуждение и сравнения см. в архивной версии этого документа (коммит c1916f8, раздел источников).
